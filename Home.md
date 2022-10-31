@@ -1,3 +1,3 @@
 # Studieteknik
 
-### Se Målpind
+### [Se Målpind](https://github.com/Pricelesstv/StudieTeknik/wiki/_new)
