@@ -1,0 +1,1 @@
+En stor gamingfirma skal udvikle et nyt spil til spillemarked som firmaet forventer at blive rigtigt populære
