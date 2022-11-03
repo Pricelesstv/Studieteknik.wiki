@@ -5,18 +5,18 @@ Markdown: [Tutorial](https://www.markdowntutorial.com)
 
 ● [Italics and Bold](https://github.com/Pricelesstv/StudieTeknik/wiki/Blockquotes)
 
-● Headers
+● [Headers](https://github.com/Pricelesstv/StudieTeknik/wiki/Headers)
 
-● Links
+● [Links](https://github.com/Pricelesstv/StudieTeknik/wiki/Links)
 
-● Images
+● [Images](https://github.com/Pricelesstv/StudieTeknik/wiki/Images)
 
-● Blockqoutes
+● [Blockquotes](https://github.com/Pricelesstv/StudieTeknik/wiki/Blockquotes)
 
-● Lists
+● [Lists](https://github.com/Pricelesstv/StudieTeknik/wiki/Lists)
 
-● Paragraphs
+● [Paragraphs](https://github.com/Pricelesstv/StudieTeknik/wiki/Paragraphs)
 
-My Board
+[My board](https://github.com/Pricelesstv/StudieTeknik/wiki/My-board)
 
 
