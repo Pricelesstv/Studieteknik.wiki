@@ -20,3 +20,13 @@ Markdown: [Tutorial](https://www.markdowntutorial.com)
 [My board](https://github.com/Pricelesstv/StudieTeknik/wiki/My-board)
 
 
+● [Use case](https://github.com/Pricelesstv/StudieTeknik/wiki/Use-Case)
+
+● [Mockup](https://github.com/Pricelesstv/StudieTeknik/wiki/Mockup)
+
+● [WireFrame](https://github.com/Pricelesstv/StudieTeknik/wiki/WireFrame)
+
+
+
+
+
