@@ -4,11 +4,17 @@
 Markdown: [Tutorial](https://www.markdowntutorial.com)
 
 ● Italics and Bold
+
 ● Headers
+
 ● Links
+
 ● Images
+
 ● Blockqoutes
+
 ● Lists
+
 ● Paragraphs
 
 My Board
